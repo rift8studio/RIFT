@@ -9,6 +9,16 @@
 
 A lightweight programming language designed specifically for Dear ImGui.
 
+<a href="./Docs/English/Getting-Started.md">
+  <img src="https://img.shields.io/badge/English-Documentation-8957FF?style=for-the-badge&logo=readme&logoColor=white">
+</a>
+<a href="./Docs/Arabic/Getting-Started.md">
+  <img src="https://img.shields.io/badge/Arabic-Documentation-00A67E?style=for-the-badge&logo=readme&logoColor=white">
+</a>
+
+<br>
+<br>
+
 ![Version](https://img.shields.io/badge/Version-0.27.0-8957FF?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Preview-orange?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D4?style=for-the-badge)
@@ -262,20 +272,27 @@ window "Settings" {
 
 ## Documentation
 
-Full documentation is being prepared in English and Arabic.
+Learn RIFT from scratch with step-by-step tutorials, practical examples and exercises.
 
-- Getting Started
+| Language | Getting Started |
+|----------|-----------------|
+| 🇬🇧 English | [Start Learning](./Docs/English/Getting-Started.md) |
+| 🇰🇼 العربية | [ابدأ التعلم](./Docs/Arabic/Getting-Started.md) |
+
+### Learning Path
+
 - Language Fundamentals
 - Variables and Data Types
-- Functions and Conditions
-- Loops and Collections
-- Windows and Layouts
-- UI Components
-- Events and Data Binding
+- Operators and Conditions
+- Functions and Loops
+- Windows and Components
+- Layouts and Positioning
 - Styling and Themes
 - Drawing and Animations
-- RIFT Studio
+- RIFT Studio and Debugging
 - Application Export
+
+**[Browse All Documentation →](./Docs/README.md)**
 
 ## System Requirements
 
