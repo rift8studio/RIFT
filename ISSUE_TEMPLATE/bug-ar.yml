@@ -1,0 +1,59 @@
+name: الإبلاغ عن خطأ
+description: اشرح كيف نعيد ظهور المشكلة في اللغة أو المحرر.
+title: '[Bug] '
+labels:
+- bug
+body:
+- type: markdown
+  attributes:
+    value: البلاغ علني. ابحث أولاً عن بلاغ مشابه واحذف أي كود خاص أو مفاتيح أو بيانات
+      شخصية. لا تنشر الثغرات الأمنية هنا.
+- type: dropdown
+  id: area
+  attributes:
+    label: القسم
+    options:
+    - RIFT Studio
+    - RIFT language
+    - Dear ImGui
+    - Live Preview
+    - التثبيت أو التصدير
+    - الدليل أو الأمثلة
+    - أخرى
+  validations:
+    required: true
+- type: input
+  id: version
+  attributes:
+    label: إصدار RIFT وويندوز
+    placeholder: RIFT 0.27.0, Windows 11
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: خطوات تكرار المشكلة
+    placeholder: '1. افتح…
+
+      2. اضغط…'
+  validations:
+    required: true
+- type: textarea
+  id: expected
+  attributes:
+    label: النتيجة المتوقعة
+  validations:
+    required: true
+- type: textarea
+  id: actual
+  attributes:
+    label: النتيجة الفعلية وأي رسالة خطأ
+  validations:
+    required: true
+- type: textarea
+  id: sample
+  attributes:
+    label: مثال صغير بلغة RIFT
+    render: text
+  validations:
+    required: false

@@ -1,0 +1,42 @@
+name: Feature request
+description: Suggest a change and explain how it would help.
+title: '[Feature] '
+labels:
+- enhancement
+body:
+- type: markdown
+  attributes:
+    value: Public issue. Search existing issues first. Remove private code, keys and
+      personal information. Do not post security vulnerabilities here.
+- type: dropdown
+  id: area
+  attributes:
+    label: Area
+    options:
+    - RIFT Studio
+    - RIFT language
+    - Dear ImGui
+    - Live Preview
+    - Install or export
+    - Documentation or examples
+    - Other
+  validations:
+    required: true
+- type: textarea
+  id: goal
+  attributes:
+    label: What are you trying to do?
+  validations:
+    required: true
+- type: textarea
+  id: proposal
+  attributes:
+    label: How should it work?
+  validations:
+    required: true
+- type: textarea
+  id: example
+  attributes:
+    label: Example code or sketch
+  validations:
+    required: false

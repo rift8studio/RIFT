@@ -1,0 +1,42 @@
+name: اقتراح ميزة
+description: اقترح تحسيناً واشرح كيف سيساعدك.
+title: '[Feature] '
+labels:
+- enhancement
+body:
+- type: markdown
+  attributes:
+    value: البلاغ علني. ابحث أولاً عن بلاغ مشابه واحذف أي كود خاص أو مفاتيح أو بيانات
+      شخصية. لا تنشر الثغرات الأمنية هنا.
+- type: dropdown
+  id: area
+  attributes:
+    label: القسم
+    options:
+    - RIFT Studio
+    - RIFT language
+    - Dear ImGui
+    - Live Preview
+    - التثبيت أو التصدير
+    - الدليل أو الأمثلة
+    - أخرى
+  validations:
+    required: true
+- type: textarea
+  id: goal
+  attributes:
+    label: ماذا تحاول أن تفعل؟
+  validations:
+    required: true
+- type: textarea
+  id: proposal
+  attributes:
+    label: كيف تريد أن تعمل الميزة؟
+  validations:
+    required: true
+- type: textarea
+  id: example
+  attributes:
+    label: مثال برمجي أو رسم توضيحي
+  validations:
+    required: false
