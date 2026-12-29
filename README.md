@@ -40,6 +40,63 @@ RIFT comes with its own dedicated code editor, **RIFT Studio**.
 
 > Designed for beginners. Built for creativity.
 
+## Showcase
+
+Explore what you can build with RIFT.
+
+### RIFT Studio
+
+Write code, preview interfaces, and build desktop applications in one place.
+
+<p align="center">
+  <img src="./Screenshots/Studio.png" alt="RIFT Studio" width="100%">
+</p>
+
+<p align="center">
+  <a href="./Examples/Dashboard.rift">View Dashboard Code</a>
+</p>
+
+### Built with RIFT
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <h3>UI Components</h3>
+      <img src="./Screenshots/Controls.png" width="100%" alt="UI Components">
+      <br><br>
+      <a href="./Examples/Controls.rift">View Code</a>
+    </td>
+    <td width="50%" align="center">
+      <h3>Animation Engine</h3>
+      <img src="./Screenshots/Motion.png" width="100%" alt="Animation Engine">
+      <br><br>
+      <a href="./Examples/MotionLab.rift">View Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <h3>Responsive Layouts</h3>
+      <img src="./Screenshots/Responsive.png" width="100%" alt="Responsive Layouts">
+      <br><br>
+      <a href="./Examples/Responsive.rift">View Code</a>
+    </td>
+    <td width="50%" align="center">
+      <h3>Multi-Window Support</h3>
+      <img src="./Screenshots/TwoWindows.png" width="100%" alt="Multi-Window Support">
+      <br><br>
+      <a href="./Examples/TwoWindows.rift">View Code</a>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="./Examples">
+    <img src="https://img.shields.io/badge/Browse_All_35_Examples-8957FF?style=for-the-badge&logo=github&logoColor=white" alt="Browse All Examples">
+  </a>
+</p>
+
+---
+
 ## Quick Example
 
 Create your first interactive application in just a few lines.
