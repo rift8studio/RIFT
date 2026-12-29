@@ -1,0 +1,2 @@
+# RIFT 0.28.0 Alpha
+See LICENSE.md for the proprietary RIFT terms. Dear ImGui 1.91.9b is distributed under the MIT license in bin/DearImGui-LICENSE.txt. Embedded Python 3.12.10 and its third-party components use the notices in Python/LICENSE.txt. The app runtime does not require Python. Preserve the notices when redistributing exported apps. Use the --licenses option on a standalone app to read the bundled notices.
