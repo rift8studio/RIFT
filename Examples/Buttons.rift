@@ -1,0 +1,47 @@
+// Drag the sliders to resize the real button.
+window "Button lab" {
+    titleBar = false
+    windowRadius = 22
+    size = 500, 565
+    let w = 230
+    let h = 54
+    let corners = 14
+    let enabled = true
+    let clicks = 0
+
+    func add() {
+        clicks++
+    }
+
+    text "Button lab" { fontSize = 26 }
+    slider "Width" { bind = w min = 140 max = 420 }
+    slider "Height" { bind = h min = 32 max = 100 }
+    slider "Radius" { bind = corners min = 0 max = 36 }
+    checkbox "Enabled" { bind = enabled }
+    text "{w} x {h} pixels" { align = "center" }
+
+    button "Try me" {
+        width = w
+        height = h
+        radius = corners
+        align = "center"
+        textAlign = "center"
+        textColor = #FFFFFF
+        fontSize = 19
+        color = #7955DF
+        hoverColor = #9775FF
+        activeColor = #5435CA
+        border = 1
+        borderColor = #B29BFF
+        enabled = enabled
+        onClick { add() }
+        onRightClick { clicks = 0 }
+    }
+    if not enabled {
+        text "Turn Enabled back on."
+    } else if clicks > 0 {
+        text "Clicks {clicks}  /  Right-click to reset"
+    } else {
+        text "Click the button."
+    }
+}

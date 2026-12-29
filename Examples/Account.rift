@@ -1,0 +1,21 @@
+// UI demo only. No real credentials, server, or password storage.
+window "Account" {
+    size = 485, 425
+    let page = "Sign in"
+    let name = ""
+    let code = ""
+    let note = ""
+    tabs "Mode" { bind = page items = ["Sign in", "Register"] onChange { note = "" } }
+    text page { fontSize = 26 }
+    input "Name" { bind = name hint = "Use a nickname" }
+    input "Demo PIN" { bind = code password = true }
+    button "Continue" {
+        if trim(name) == "" or len(code) < 4 {
+            note = "Try a nickname and 4 demo characters"
+        } else {
+            note = "Demo only. Hello {name}!"
+            code = ""
+        }
+    }
+    text note { color = #BEABFF wrap = true }
+}

@@ -1,0 +1,24 @@
+// Drag the empty background. Press Esc to close.
+let volume = 40
+let sound = true
+window "DEAR IMGUI" {
+    titleBar = false
+    windowRadius = 24
+    draggable = true
+    closeButton = true
+    minimizeButton = true
+    center = true
+    topMost = false
+    size = 430, 350
+    background = #14151F
+    accent = #9273FA
+    radius = 10
+    text "Sound settings" { fontSize = 24 }
+    toggle "Sound" { bind = sound }
+    slider "Volume" { bind = volume }
+    text "Level  {volume}%" { color = #BCACFF }
+    button "Reset" {
+        gradient = #6553DD
+        onClick { volume = 40 sound = true }
+    }
+}

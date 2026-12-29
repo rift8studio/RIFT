@@ -1,0 +1,27 @@
+// Two ways to write buttons. Both use Dear ImGui.
+window "Shortcuts" {
+    size = 460, 380
+    int count = 0
+    text "Count {count}"
+
+    if (button("Add one", 160, 44)) {
+        count++
+    }
+    sameLine
+    if (button("Minus one", 160, 44)) {
+        count--
+    }
+
+    button "Reset" {
+        width = "auto"
+        padding = 28
+        align = "center"
+        onClick { count = 0 }
+    }
+    button "Double" {
+        width = "75%"
+        align = "center"
+        enabled = count != 0
+        onClick { count *= 2 }
+    }
+}

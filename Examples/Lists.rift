@@ -1,0 +1,7 @@
+let names = ["Home", "Draft", "Settings"]
+push(names, "Exit")
+for name in names {
+    if name == "Draft" { continue }
+    print(name)
+    if name == "Exit" { break }
+}

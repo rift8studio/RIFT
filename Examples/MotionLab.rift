@@ -1,0 +1,23 @@
+// Press F5 to animate. The preview shows the first frame.
+window "Motion lab" {
+    size = 510, 395
+    titleBar = false
+    windowRadius = 24
+    let level = 0.0
+    let tint = #9878FF
+    let running = true
+    let clock = 0.0
+    onUpdate {
+        if running {
+            clock += deltaTime()
+            level = 50 - 50 * cos(clock * 2)
+            tint = mixColor(#926CFF, #63E7C7, level / 100)
+        }
+    }
+    text "Motion lab" { fontSize = 26 }
+    text "Time, color and position" { color = #B2ACCE }
+    circle { size = 40, 40 x = 24 + round(level * 4) color = tint }
+    progress "" { bind = level color = tint }
+    checkbox "Animate" { bind = running }
+    button "Restart" { clock = 0.0 running = true }
+}

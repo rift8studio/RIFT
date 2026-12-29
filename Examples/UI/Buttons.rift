@@ -1,0 +1,22 @@
+// Defaults can be changed once here or separately at each call.
+widget MyButton(label, color = #7555DD, width = 200, height = 45, radius = 12) {
+    button label {
+        size = width, height
+        color = color
+        radius = radius
+        transition = 0.16
+    }
+}
+
+widget SoftButton(label, tint = #3A3855) {
+    button label {
+        height = 42
+        color = tint
+        radius = 12
+        hoverColor = #504C70
+    }
+}
+
+widget PageTitle(label, points = 26) {
+    text label { fontSize = points }
+}

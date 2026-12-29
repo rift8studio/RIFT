@@ -1,0 +1,19 @@
+enum Screen { Home, Preferences }
+struct Person { string name int points }
+func doubleScore(n): int { return n * 2 }
+
+let user = Person("Fahd", 18)
+let board = [[0, 0], [0, 0]]
+board[0][1] = doubleScore(user.points)
+let page = Screen.Home
+switch page {
+    case Screen.Home { print(user.name) }
+    default { print("Preferences") }
+}
+print(board[0][1])
+print(join(split("one,two,three", ","), " / "))
+try {
+    print(sqrt(-1))
+} catch problem {
+    print("Caught a math error")
+}

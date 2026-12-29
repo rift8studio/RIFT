@@ -1,0 +1,9 @@
+window "RIFT" {
+    size = 455, 335
+    rtl = true
+    let count = 0
+    text "هلا فيك في ريفت" { fontSize = 28 }
+    text "عدد الضغطات {count}"
+    button "زيد واحد" { height = 48 count++ }
+    button "ابدأ من جديد" { color = #383653 count = 0 }
+}

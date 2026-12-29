@@ -1,0 +1,17 @@
+// Click Debug, then Step. Watch points change from 2 to 5 to 10.
+let points = 2
+let bonus = 3
+points += bonus
+points = points * 2
+print("Score {points}")
+
+window "Score" {
+    size = 360, 220
+    text "Points  {points}" { fontSize = 24 }
+    button "Add bonus" {
+        onClick {
+            points += bonus
+            print("Score {points}")
+        }
+    }
+}

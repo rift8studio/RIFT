@@ -1,0 +1,15 @@
+// Only load the themes. The buttons come from RIFT itself.
+import "UI/Themes"
+window "Pick a theme" {
+    size = 460, 265
+    let current = Violet
+    let name = "Violet"
+    theme = current
+    text "Palette   /   {name}" { fontSize = 25 }
+    text "Click a button to switch the window theme."
+    row {
+        button "Violet" { current = Violet name = "Violet" }
+        button "Mint" { current = Mint name = "Mint" }
+        button "Paper" { current = Paper name = "Paper" }
+    }
+}

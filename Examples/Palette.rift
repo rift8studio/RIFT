@@ -1,0 +1,29 @@
+// Change the palette, save, then run again.
+const palette = [#7352D4, #147D72, #B84464]
+const names = ["Violet", "Teal", "Rose"]
+let current = 0
+
+func nextColor(index) {
+    index += 1
+    if index >= len(palette) {
+        return 0
+    }
+    return index
+}
+
+window "RIFT  |  Palette" {
+    size = 420, 274
+    background = #161620
+    text "BUTTON COLOR" { color = #C3B9EB }
+    text names[current]
+
+    button "Next color" {
+        color = palette[current]
+        onClick { current = nextColor(current) }
+    }
+
+    button "Reset" {
+        color = #343447
+        onClick { current = 0 }
+    }
+}

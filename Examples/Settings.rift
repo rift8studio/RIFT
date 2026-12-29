@@ -1,0 +1,18 @@
+/* A settings panel. Mix let and explicit types. */
+string title = "Settings"
+int width = 400
+let padding = 20
+float opacity = 0.9
+bool enabled = true
+color accent = #865DFF
+
+print(title)
+print("Button width: " + (width - padding * 2))
+
+if enabled and opacity > 0 {
+    print("Active: " + accent)
+} else if not enabled {
+    print("Disabled")
+} else {
+    print("Hidden")
+}

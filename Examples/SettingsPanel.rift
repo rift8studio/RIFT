@@ -1,0 +1,33 @@
+style action {
+    height = 46
+    radius = 14
+    color = #7655DC
+}
+
+window "Preferences" {
+    size = 475, 430
+    let name = "Fahd"
+    let status = "Edit your display name"
+    text "Preferences" { fontSize = 26 }
+    input "Name" { bind = name }
+    button "Save" {
+        style = action
+        onClick {
+            writeText("name.txt", trim(name))
+            status = "Saved"
+        }
+    }
+    button "Load" {
+        style = action
+        color = #343047
+        onClick {
+            try {
+                name = readText("name.txt")
+                status = "Loaded"
+            } catch problem {
+                status = "Save a name first"
+            }
+        }
+    }
+    text status
+}

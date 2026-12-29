@@ -1,0 +1,25 @@
+// Copy the UI folder beside your own main.rift to reuse these widgets.
+import "UI"
+
+window "Component lab" {
+    size = 450, 355
+    theme = Violet
+    let score = 0
+
+    PageTitle("Score   {score}")
+    text "One widget, two actions" { color = #B3ABCF }
+
+    MyButton("Add one") {
+        width = 260
+        onClick { score++ }
+    }
+    MyButton("Add five") {
+        color = #167D73
+        width = 320
+        radius = 18
+        onClick { score += 5 }
+    }
+    SoftButton("Reset") {
+        onClick { score = 0 }
+    }
+}

@@ -1,0 +1,21 @@
+// Pick a type, or use let to choose it automatically.
+let title = "My first app"
+string name = "Fahd"
+int clicks = 0
+float price = 1.5
+bool enabled = true
+color accent = #8057E7
+
+window title {
+    size = 420, 300
+    text "Welcome " + name
+    text "Clicks: " + clicks
+    text "Total: " + (price * clicks)
+    button "Add one" {
+        color = accent
+        onClick {
+            if enabled { clicks += 1 }
+        }
+    }
+    button "Reset" { clicks = 0 }
+}

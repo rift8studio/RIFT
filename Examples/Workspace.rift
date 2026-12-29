@@ -1,0 +1,37 @@
+window "Workspace" {
+    size = 790, 610
+    resizable = true
+    let mode = "Edit"
+    let notes = "Drag the card to its target"
+    let strength = 0.5
+
+    menuBar {
+        menu "File" { button "Clear notes" { notes = "" } }
+    }
+    text "Workspace" { fontSize = 24 }
+    child "Document" {
+        size = 420, 190
+        inputMultiline "" { bind = notes }
+    }
+    row {
+        button "Card" { width = 185 drag = "note" }
+        button "Drop here" { width = 205 drop = "note" onClick { notes = "Received" } }
+    }
+    contextMenu { button "Reset" { notes = "Ready" } }
+    tree "More" {
+        table {
+            columns = 2
+            text "Mode"
+            text mode
+            text "Intensity"
+            text strength
+        }
+    }
+    modal "About" { text "A small RIFT workspace." }
+    dock "Inspector" {
+        size = 276, 290
+        position = 490, 56
+        listBox "Mode" { bind = mode items = ["Edit", "View", "Share"] }
+        dragFloat "Amount" { bind = strength speed = 0.01 min = 0 max = 1 }
+    }
+}

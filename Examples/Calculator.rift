@@ -1,0 +1,21 @@
+window "Calculator" {
+    size = 460, 420
+    let a = 8
+    let b = 2
+    let answer = "Choose an operation"
+
+    text "Calculator" { fontSize = 26 }
+    inputInt "First" { bind = a }
+    inputInt "Second" { bind = b }
+    row {
+        button "+" { answer = toString(a + b) }
+        button "-" { answer = toString(a - b) }
+        button "x" { answer = toString(a * b) }
+        button "/" {
+            if b == 0 { answer = "Choose a non-zero divisor" }
+            else { answer = toString(a / b) }
+        }
+    }
+    text answer { fontSize = 22 color = #74DABC }
+    button "Clear" { a = 0 b = 0 answer = "Ready" }
+}

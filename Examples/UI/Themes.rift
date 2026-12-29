@@ -1,0 +1,4 @@
+// Window palettes. Use theme = Violet, Mint or Paper.
+const Violet = {background=#171625 text=#F5F3FF accent=#7351DA panel=#2B2941 radius=12}
+const Mint = {background=#102426 text=#D5F9ED accent=#167D73 panel=#183B3D radius=16}
+const Paper = {background=#F4F4FA text=#222333 accent=#435BC0 panel=#DBDEF0 radius=8}

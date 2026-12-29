@@ -1,0 +1,25 @@
+// Run this file to see the results in Output.
+func buttonWidth(panel, padding) {
+    return panel - padding * 2
+}
+print(buttonWidth(400, 20))
+
+let count = 0
+repeat 3 {
+    count += 1
+    print("Button " + count)
+}
+
+while count > 0 {
+    count -= 1
+}
+print("Remaining: " + count)
+
+const padding = 8
+let widths = [100, 120, 140]
+let i = 0
+repeat len(widths) {
+    widths[i] -= padding * 2
+    i += 1
+}
+print(widths)

@@ -1,0 +1,11 @@
+window "Sketch" {
+    size = 525, 590
+    let ink = #9C8CF9
+    let radius = 4
+    text "Sketch" { fontSize = 26 }
+    curve { points = [0, 62, 125, 0, 310, 105, 440, 6] height = 84 color = ink thickness = 3 }
+    picker "Ink" { bind = ink }
+    slider "Brush" { min = 1 max = 10 bind = radius }
+    text "F5 to draw. Right click clears the canvas."
+    canvasPoint { height = 230 thickness = radius color = ink }
+}

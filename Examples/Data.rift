@@ -1,0 +1,11 @@
+func hello(name = "Guest") { return "Welcome {name}" }
+let player = { name = "Fahd" health = 85 }
+player.health += 10
+print(hello())
+print(upper(player.name))
+print("Health {player.health}")
+print(clamp(player.health, 0, 100))
+print(lerp(0, 100, 0.25))
+save("player.json", player)
+let data = load("player.json")
+print(hello(data.name))

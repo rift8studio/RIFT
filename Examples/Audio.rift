@@ -1,0 +1,27 @@
+// Try changing the accent, then save
+let volume = 65
+let sound = true
+let mode = "Studio"
+
+window "Sound settings" {
+    size = 460, 380
+    accent = #9774FF
+
+    text "Audio" { fontSize = 26 }
+    toggle "Enable sound" { bind = sound }
+    slider "Volume" { bind = volume }
+    combo "Mode" {
+        items = ["Studio", "Game", "Cinema"]
+        bind = mode
+    }
+    text "{mode}   /   {volume}%"
+    button "Reset settings" {
+        gradient = #6646DB
+        animation = "slide"
+        onClick {
+            volume = 65
+            sound = true
+            mode = "Studio"
+        }
+    }
+}

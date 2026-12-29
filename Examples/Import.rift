@@ -1,0 +1,2 @@
+import "Theme"
+text title { color = accent }

@@ -1,0 +1,36 @@
+func heading(title) {
+    text title { fontSize = 25 color = #BCA8FF }
+    separator
+}
+
+window "My workspace" {
+    size = 520, 400
+    let page = "Home"
+    let sound = true
+    let options = ["Home", "Audio", "About"]
+
+    row {
+        for name in options {
+            button name {
+                height = 42
+                onClick { page = name }
+            }
+        }
+    }
+    panel {
+        height = 230
+        heading(page)
+        if page == "Home" {
+            text "Pick a page above."
+        } else if page == "Audio" {
+            toggle "Sound" { bind = sound }
+            if sound {
+                text "Audio is enabled."
+            } else {
+                text "Muted."
+            }
+        } else {
+            text "Built with RIFT"
+        }
+    }
+}

@@ -1,0 +1,31 @@
+// Try editing the numbers, or click Add sample.
+window "Dashboard" {
+    size = 510, 500
+    center = true
+    resizable = true
+    let visits = [12, 36, 24, 51, 38, 72, 54, 61, 82, 73]
+    let live = true
+
+    text "Studio overview" { fontSize = 26 }
+    text "VISITS  /  THIS WEEK" { color = #A9A2C7 }
+    plotLines "" {
+        values = visits
+        color = #9A83FF
+        height = 140
+    }
+
+    row {
+        text "Latest reading"
+        text last(visits) { color = #68E3BD }
+    }
+    checkbox "Accept new readings" { bind = live }
+    button "Add sample" {
+        enabled = live
+        height = 48
+        radius = 14
+        onClick {
+            remove(visits, 0)
+            push(visits, random(10, 95))
+        }
+    }
+}

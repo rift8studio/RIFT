@@ -1,0 +1,21 @@
+// Silent interface mockup. F5 runs the timer.
+window "Player" {
+    size = 440, 435
+    let playing = false
+    let playhead = 0.0
+    onUpdate {
+        if playing {
+            playhead += deltaTime()
+            if playhead >= 30 { playing = false playhead = 0.0 }
+        }
+    }
+    rect { height = 104 radius = 18 stops = [#624BC6, #CF83AD, #F2BC87] }
+    text "Evening light" { fontSize = 26 }
+    text "Player interface  /  30 seconds" { color = #A8A6C5 }
+    slider "Seek" { bind = playhead max = 30 }
+    row {
+        if playing { button "Pause" { playing = false } }
+        else { button "Play" { playing = true } }
+        button "Restart" { playhead = 0.0 }
+    }
+}

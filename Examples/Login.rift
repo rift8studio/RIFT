@@ -1,0 +1,6 @@
+window "Login" {
+    size = 450, 350
+    background = #161620
+    text "Welcome back"
+    button "Continue" { color = #865DFF }
+}

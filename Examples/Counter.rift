@@ -1,0 +1,14 @@
+let clicks = 0
+
+window "Counter" {
+    size = 420, 260
+    text "Clicks {clicks}" { fontSize = 24 }
+
+    button "Add one" {
+        color = #8053FF
+        radius = 12
+        onClick { clicks++ }
+    }
+
+    button "Reset" { clicks = 0 }
+}

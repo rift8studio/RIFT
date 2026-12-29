@@ -1,0 +1,9 @@
+// Change true to false and run again.
+let enabled = true
+let buttonColor = #777777
+
+if enabled {
+    buttonColor = #865DFF
+}
+
+print("Button color: " + buttonColor)
