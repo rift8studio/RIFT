@@ -1,6 +1,9 @@
 <div align="center">
 
-# RIFT
+<img src="./banner.png" alt="RIFT" width="100%">
+
+<br>
+<br>
 
 ### Build beautiful interfaces with less code.
 
@@ -330,7 +333,7 @@ The source code of the RIFT engine and RIFT Studio remains private.
 
 <div align="center">
 
-### RIFT
+<img src="./logo.png" alt="RIFT Logo" width="100">
 
 **Create more. Write less.**
 
